@@ -1,2 +1,2 @@
-# semanatec
+	# Semana Tec Mayo 2026
 ejemplo
